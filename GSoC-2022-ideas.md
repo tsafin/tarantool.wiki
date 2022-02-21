@@ -106,7 +106,7 @@ To speed up data access in Vinyl we also maintain cache of tuples (to be more pr
 
 **Required skills:** C
 
-**Mentor:** Nikita Pettik
+**Mentor:** Nikita Pettik, Anastasiy Belyaev
 
 ## Make vinyl memory level dumping independent from memtx
 
@@ -120,7 +120,7 @@ Currently, the only way of forcing [LSM-tree](https://en.wikipedia.org/wiki/Log-
 
 **Required skills:** C
 
-**Mentors:** Nikita Pettik, Georgiy Lebedev
+**Mentors:** Nikita Pettik, Georgiy Lebedev, Anastasiy Belyaev
 
 ## Add massive end-to-end testing for concurrent operations in _vinyl_
 In [#4821](https://github.com/tarantool/tarantool/issues/4821) we found that Tarantool may crash or get stuck if a failed memory dump happens concurrently with a DDL operation. However, this is not the only case where dump failure occurring in parallel with another operation may lead to bugs. Thus, we need provide test scenarios covering combination of dump/compact fails and concurrent index/space drop/alter/creation operations. 
