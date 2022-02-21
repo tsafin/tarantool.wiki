@@ -92,7 +92,7 @@ We have the following automatic adjustment strategies, which we should all emplo
 
 **Required skills:** C
 
-**Mentor:** Nikita Pettik
+**Mentor:** Nikita Pettik, Anastasiy Belyaev
 
 ## Implement persistent tuple cache
 
